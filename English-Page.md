@@ -18,7 +18,7 @@ byte[]abc="abc".getBytes(StandardCharsets.US_ASCII);
 GMUtil.sm3(abc);
 // or
 GMProvider provider=new GMProvider();
-MessageDigest digest=MessageDigest.getInstance(algorithm,provider);
+MessageDigest digest=MessageDigest.getInstance("SM3", provider);
 digest.digest(abc);
 ```
 
