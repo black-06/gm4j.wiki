@@ -1,6 +1,8 @@
 ## About
 
-gm4j is the implementation of the Chinese national security algorithm in java.
+gm4j is the implementation of the Chinese security standardization algorithm in java.
+
+see [Chinese cryptography standardization technical committee](http://www.gmbz.org.cn/)
 
 ## Features
 
